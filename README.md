@@ -1,38 +1,36 @@
 # Hi👋
 
-## 🔬 Research Interests
+### Research Interests
 
-My current research interests include:
+`Automatic Speech Recognition` `AI Agents` `Machine Learning` `Intelligent Communications`
 
-* Automatic Speech Recognition (ASR)
-* AI Agents
-* Machine Learning
-* Intelligent Communications
+### Education
 
-## 🎓 Education
+| Institution                                        | Degree / Status                                                  |
+| -------------------------------------------------- | ---------------------------------------------------------------- |
+| Beijing University of Posts and Telecommunications | B.Eng. in Telecommunications Engineering with Management         |
+| Queen Mary University of London                    | First-Class Honours Bachelor's Degree                            |
+| Beijing Institute of Technology                    | Incoming Master's Student, School of Information and Electronics |
 
-**Beijing University of Posts and Telecommunications (BUPT)**
-B.Eng. in Telecommunications Engineering with Management
-International School
+### Highlights
 
-**Queen Mary University of London (QMUL)**
-First-Class Honours Bachelor's Degree
-Most courses graded A, with a few graded B; all major-related courses graded A
+* First-Class Honours Bachelor's Degree from **Queen Mary University of London**
+* Most undergraduate courses graded **A**, with a few graded **B**
+* All major-related courses graded **A**
+* Provincial Third Prize, **Datang Cup Competition**, 2025
 
-**Beijing Institute of Technology (BIT)**
-Incoming Master's Student
-School of Information and Electronics
-
-## 🏆 Honors & Awards
+<details>
+<summary><b>Honors & Awards</b></summary>
 
 * University Third-Class Scholarship, 2023
 * Outstanding League Member, 2023
 * University Second-Class Scholarship, 2024
 * Merit Student Award, 2024
 * Outstanding Graduate Award, 2026
-* First-Class Honours Bachelor's Degree, Queen Mary University of London
 * Provincial Third Prize, Datang Cup Competition, 2025
 
-## 📫 Contact
+</details>
 
-Email: **[weilaiyuxuexi@163.com](mailto:weilaiyuxuexi@163.com)**
+### Contact
+
+📫 Email: **[weilaiyuxuexi@163.com](mailto:weilaiyuxuexi@163.com)**
