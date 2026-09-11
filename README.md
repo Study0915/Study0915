@@ -11,7 +11,7 @@
 | -------------------------------------------------- | ---------------------------------------------------------------- |
 | Beijing University of Posts and Telecommunications | B.Eng. in Telecommunications Engineering with Management         |
 | Queen Mary University of London                    | First-Class Honours Bachelor's Degree                            |
-| Beijing Institute of Technology                    | Incoming Master's Student, School of Information and Electronics |
+| Beijing Institute of Technology                    | Master's Student, School of Information and Electronics |
 
 </details>
 
